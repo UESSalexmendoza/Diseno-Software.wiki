@@ -18,4 +18,9 @@ Esta wiki documenta todo el proceso de desarrollo de nuestro proyecto universita
 ***
 Este proyecto está siendo desarrollado de manera colaborativa utilizando GitHub, promoviendo buenas prácticas como el uso de ramas, revisiones de código y documentación continua.
 
+### Participantes
+- Alex Mendoza
+- Bryan Cuenca
+- Oscar Vallejo
+
 ¡Gracias por visitar nuestra Wiki! Para cualquier cambio o actualización, recuerda seguir las buenas prácticas del equipo y registrar las decisiones en la bitácora de cambios.
