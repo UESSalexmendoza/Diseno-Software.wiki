@@ -9,4 +9,4 @@
 - [🔁 Estrategia de Git](Estrategia-Git)
 ## 🏠 Documentos
 ### Fase 1
-- [📝 Conformación del equipo (PDF)](../blob/main/Fase%201/Actas/Acta-01.pdf)
+- [📝 Conformación del equipo (PDF)](../blob/main/Fase%201/Actas/01-Acta-de-Conformacion-del-Equipo.pdf)
