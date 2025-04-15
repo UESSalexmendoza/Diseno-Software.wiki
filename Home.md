@@ -2,17 +2,16 @@ Plataforma de Trueque de Libros – Equipo 8
 
 Esta wiki documenta todo el proceso de desarrollo de nuestro proyecto universitario “Del Diseño al Prototipo: Construyendo Software Colaborativamente”, cuyo objetivo es construir una plataforma donde estudiantes puedan intercambiar libros de forma segura, organizada y local.
 
-Aquí encontrarás:
+## Aquí encontrarás:
+- Roles y responsabilidades del equipo
 
-Roles y responsabilidades del equipo
+- Cronograma y planificación de tareas
 
-Cronograma y planificación de tareas
+- Análisis de requerimientos y actores del sistema
 
-Análisis de requerimientos y actores del sistema
+- Decisiones de diseño y arquitectura adoptadas
 
-Decisiones de diseño y arquitectura adoptadas
-
-Avances técnicos, flujos de trabajo en GitHub y prototipo
+- Avances técnicos, flujos de trabajo en GitHub y prototipo (Fase 2)
 
 Trabajo en equipo y colaboración Este proyecto está siendo desarrollado de manera colaborativa utilizando GitHub, promoviendo buenas prácticas como el uso de ramas, revisiones de código y documentación continua.
 
