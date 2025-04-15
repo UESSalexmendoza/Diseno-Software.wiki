@@ -1,0 +1,1 @@
+![](https://educacioncontinua.uees.edu.ec/site/uploads/2024/02/logo-uees-educacion-continua.png)
