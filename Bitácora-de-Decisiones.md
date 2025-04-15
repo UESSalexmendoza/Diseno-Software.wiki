@@ -10,6 +10,7 @@ Este documento registra las decisiones más importantes tomadas durante el desar
 | 14/04/2025  | Estilo arquitectónico                       | Se opta por arquitectura Cliente-Servidor con patrón MVC.                        | Alex, Oscar                   |
 | 14/04/2025  | Asignación de roles                         | Alex Mendoza es el Líder de Proyecto, Oscar Vallejo es el Arquitecto, y Bryan Cuenca el Analista. | Todo el equipo                |
 | 15/04/2025  | Creacion de Bitacora de decisiones                         | Se crea pagina para registro de bitacora | Alex Mendoza                |
+| 15/04/2025  | Creacion de Ramas                         | Se crean ramas para cada colaborador del equipo | Alex Mendoza                |
 
 ---
 
