@@ -7,6 +7,6 @@
 - [🏗️ Diseño Arquitectónico](Diseño-Arquitectónico)
 - [📅 Cronograma Diario](Cronograma)
 - [🔁 Estrategia de Git](Estrategia-Git)
-- [🏠 Documentos]
-## 📂 Fase 1
-- [📝 Conformacion del equipo (PDF)](../blob/main/Fase%201/Actas/Acta-01.pdf)
+## 🏠 Documentos
+### Fase 1
+- [📝 Conformación del equipo (PDF)](../blob/main/Fase%201/Actas/Acta-01.pdf)
