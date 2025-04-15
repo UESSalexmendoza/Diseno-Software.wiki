@@ -1,3 +1,5 @@
+![](https://educacioncontinua.uees.edu.ec/site/uploads/2024/02/logo-uees-educacion-continua.png)
+
 # Plataforma de Trueque de Libros – Equipo 8
 
 Esta wiki documenta todo el proceso de desarrollo de nuestro proyecto universitario “Del Diseño al Prototipo: Construyendo Software Colaborativamente”, cuyo objetivo es construir una plataforma donde estudiantes puedan intercambiar libros de forma segura, organizada y local.
