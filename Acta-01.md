@@ -1,7 +1,7 @@
 # Acta de Reunión No. 1 – Asignación de Roles  
 **Proyecto:** Plataforma de Trueque de Libros – Equipo 8  
 **Fecha:** 14 de abril de 2025  
-**Lugar:** Reunión virtual (Google Meet)  
+**Lugar:** Reunión virtual (Whatsapp)  
 **Hora de inicio:** 10h00  
 **Hora de finalización:** 10h45  
 
