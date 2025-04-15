@@ -9,6 +9,7 @@ Este documento registra las decisiones más importantes tomadas durante el desar
 | 14/04/2025  | Herramientas a utilizar                     | Se usará django para frontend, python para backend, y MySql como base de datos. | Alex, Oscar, Bryan            |
 | 14/04/2025  | Estilo arquitectónico                       | Se opta por arquitectura Cliente-Servidor con patrón MVC.                        | Alex, Oscar                   |
 | 14/04/2025  | Asignación de roles                         | Alex Mendoza es el Líder de Proyecto, Oscar Vallejo es el Arquitecto, y Bryan Cuenca el Analista. | Todo el equipo                |
+| 15/04/2025  | Creacion de Bitacora de decisiones                         | Se crea pagina para registro de bitacora | Alex Mendoza                |
 
 ---
 
