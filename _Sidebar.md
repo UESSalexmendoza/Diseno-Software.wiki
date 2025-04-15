@@ -1,7 +1,7 @@
 # 📚 Menú de Navegación
 
 - [🏠 Inicio](Home)
-- [🏠 Actas](Actas)
+- [🏠 Actas](Acta 01)
 - [👥 Roles y Responsabilidades](Roles-y-Responsabilidades)
 - [📝 Bitácora de Decisiones](Bitácora-de-Decisiones)
 - [✅ Requerimientos del Sistema](Requerimientos-del-Sistema)
