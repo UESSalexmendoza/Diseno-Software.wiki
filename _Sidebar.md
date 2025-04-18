@@ -9,9 +9,9 @@
 - [🔁 Estrategia de Git](Estrategia-Git)
 ## 🏠 Documentos
 ### Fase 1
-- [📝 Actas](../blob/main/Fase%201/Actas/01-Acta-de-Conformacion-del-Equipo.pdf)
-- [📝 Rubricas](../blob/main/Fase%201/Actas/01-Acta-de-Conformacion-del-Equipo.pdf)
-- [📝 Documentacion](../blob/main/Fase%201/Actas/01-Acta-de-Conformacion-del-Equipo.pdf)
+- [📝 Actas](https://github.com/UESSalexmendoza/Diseno-Software/tree/main/Fase%201/Actas)
+- [📝 Rubricas](https://github.com/UESSalexmendoza/Diseno-Software/tree/main/Fase%201/Rubricas)
+- [📝 Documentacion](https://github.com/UESSalexmendoza/Diseno-Software/tree/main/Fase%201/Documentacion)
 
 ## 📁 Documentación Principal
 - [📄 README del Proyecto](../blob/main/README.md)
