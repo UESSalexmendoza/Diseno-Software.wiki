@@ -113,6 +113,34 @@ Ayuda a visualizar la infraestructura de ejecución de la plataforma, asegurando
 
 ---
 
+## 📦 Plan de Despliegue (Deployment Plan)
+
+### Fase 1: Desarrollo local
+- Configuración de un entorno virtual (`venv`) en la máquina de desarrollo.
+- Instalación de dependencias utilizando `pip` a partir del archivo `requirements.txt`.
+- Ejecución del servidor de aplicaciones Django en modo desarrollo mediante el comando `python manage.py runserver`.
+- Uso de una base de datos local (MySQL en localhost) para pruebas funcionales iniciales.
+
+### Fase 2: Ambiente de pruebas
+- Instalación de Django y MySQL en un servidor de staging o prueba (preferentemente con sistema operativo Linux).
+- Configuración del servidor para permitir el acceso interno del equipo de desarrollo.
+- Despliegue de la aplicación en el servidor utilizando configuraciones básicas de producción (`python manage.py collectstatic`, `python manage.py migrate`).
+- Realización de pruebas de integración de módulos principales (usuarios, libros, catálogos, contacto).
+- Verificación de la conectividad segura con la base de datos MySQL en entorno de pruebas.
+
+### Fase 3: Producción
+- Configuración de un servidor de producción con **NGINX** como proxy inverso y **Gunicorn** como servidor de aplicaciones WSGI para Django (alternativamente Apache + mod_wsgi).
+- Habilitación de comunicaciones seguras mediante la implementación de certificados SSL (Let's Encrypt o similar) para uso de HTTPS.
+- Configuración de la base de datos MySQL en un servidor dedicado o instancia protegida dentro de una red privada o VPN.
+- Ajuste de configuraciones críticas en Django:
+  - Desactivar modo de depuración (`DEBUG = False`).
+  - Configurar las variables de entorno y gestionar de forma segura los secretos de la aplicación (`SECRET_KEY`, credenciales de base de datos, etc.).
+  - Definición de políticas de seguridad de cabeceras HTTP (Content Security Policy, X-Frame-Options, etc.).
+- Despliegue definitivo de la aplicación para acceso de usuarios finales.
+
+---
+
+
 # 🗓️ Próximas actividades previstas
 
 - Implementación de flujo de **moderación de publicaciones** (Asignar permisos de aprobación).
