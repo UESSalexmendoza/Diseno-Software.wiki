@@ -8,6 +8,7 @@
 - [🏗️ Diseño Arquitectónico](Diseño-Arquitectónico)
 - [🔗 Componentes](Componentes)
 - [🚀 Despliegue de la Plataforma](Despliegue)
+- [⚙️ Requerimientos de Infraestructura](RequerimientoIT)
 - [🔁 Estrategia de Git](Estrategia-Git)
 ## 🏠 Documentos
 ### Fase 1
