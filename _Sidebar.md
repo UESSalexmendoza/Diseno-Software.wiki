@@ -7,6 +7,7 @@
 - [✅ Requerimientos del Sistema](Requerimientos-del-Sistema)
 - [🏗️ Diseño Arquitectónico](Diseño-Arquitectónico)
 - [🔗 Componentes](Componentes)
+- [🚀 Despliegue de la Plataforma](Despliegue)
 - [🔁 Estrategia de Git](Estrategia-Git)
 ## 🏠 Documentos
 ### Fase 1
