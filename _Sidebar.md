@@ -18,5 +18,10 @@
 - [📝 Actas](https://github.com/UESSalexmendoza/Diseno-Software/tree/main/Fase%201/Actas)
 - [📝 Rubricas](https://github.com/UESSalexmendoza/Diseno-Software/tree/main/Fase%201/Rubricas)
 - [📝 Documentacion](https://github.com/UESSalexmendoza/Diseno-Software/tree/main/Fase%201/Documentacion)
+### Fase 2
+- [📝 Actas](https://github.com/UESSalexmendoza/Diseno-Software/tree/main/Fase%202/Actas)
+- [📝 Rubricas](https://github.com/UESSalexmendoza/Diseno-Software/tree/main/Fase%202/Rubricas)
+- [📝 Documentacion](https://github.com/UESSalexmendoza/Diseno-Software/tree/main/Fase%202/Documentacion)
+
 ## 📁 Documentación Principal
 - [📄 README del Proyecto](../blob/main/README.md)
