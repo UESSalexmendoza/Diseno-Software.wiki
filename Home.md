@@ -6,14 +6,15 @@ Esta wiki documenta todo el proceso de desarrollo de nuestro proyecto universita
 
 ## Aquí encontrarás:
 - Roles y responsabilidades del equipo
-
 - Cronograma y planificación de tareas
-
 - Análisis de requerimientos y actores del sistema
-
 - Decisiones de diseño y arquitectura adoptadas
-
-- Avances técnicos, flujos de trabajo en GitHub y prototipo (Fase 2)
+- Diagrama de componentes o módulos principales
+- Diagrama de despliegue
+- Diagramas de clases
+- Diagramas de secuencia 
+- Modelo de datos
+- Justificación de patrones de diseño usados
 
 ### Trabajo en equipo y colaboración 
 
