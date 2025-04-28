@@ -9,6 +9,7 @@
 - [🔗 Componentes](Componentes)
 - [🚀 Despliegue de la Plataforma](Despliegue)
 - [⚙️ Requerimientos de Infraestructura](RequerimientoIT)
+- [📚 Diseño de Clases(Clases)
 - [🔁 Estrategia de Git](Estrategia-Git)
 ## 🏠 Documentos
 ### Fase 1
