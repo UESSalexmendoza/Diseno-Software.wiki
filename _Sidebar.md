@@ -10,6 +10,7 @@
 - [🚀 Despliegue de la Plataforma](Despliegue)
 - [⚙️ Requerimientos de Infraestructura](RequerimientoIT)
 - [📚 Diseño de Clases](Clases)
+- [📦 Acciones sobre clases](AccionesClases)
 - [🔁 Estrategia de Git](Estrategia-Git)
 ## 🏠 Documentos
 ### Fase 1
