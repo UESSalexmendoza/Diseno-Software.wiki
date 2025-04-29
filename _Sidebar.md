@@ -12,6 +12,7 @@
 - [📚 Diseño de Clases](Clases)
 - [📦 Acciones sobre clases](AccionesClases)
 - [📚 Modelo de Datos](Modelo)
+- [📚 Justificación de Patrones de Diseño](Diseno)
 - [🔁 Estrategia de Git](Estrategia-Git)
 ## 🏠 Documentos
 ### Fase 1
