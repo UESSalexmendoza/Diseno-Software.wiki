@@ -14,6 +14,7 @@
 - [📚 Modelo de Datos](Modelo)
 - [📚 Justificación de Patrones de Diseño](Diseno)
 - [📘 Documentación de Casos de Uso](Casos-Uso)
+- [🔄 Diagrama de Actividad](Diagrama-Actividad)
 - [🔁 Estrategia de Git](Estrategia-Git)
 ## 🏠 Documentos
 ### Fase 1
