@@ -59,16 +59,16 @@ Este documento detalla los principales casos de uso de la plataforma **Trueque d
 
 ## 🛠️ Casos de Uso del Administrador
 
-- **CU-1013 – Revisar y autorizar publicaciones**  
+- **CU-013 – Revisar y autorizar publicaciones**  
   Revisa los libros pendientes de publicación y los aprueba o rechaza.
 
-- **CU-1014 – Gestionar categorías**  
+- **CU-014 – Gestionar categorías**  
   Administra las categorías disponibles para clasificar libros.
 
-- **CU-1015 – Gestionar catálogos**  
+- **CU-015 – Gestionar catálogos**  
   Permite gestionar catálogos como estados de libro, tipos de contacto, perfiles, etc.
 
-- **CU-1016 – Ver estadísticas**  
+- **CU-016 – Ver estadísticas**  
   Muestra métricas generales de uso: publicaciones, solicitudes, usuarios.
 
 - **CU-017 – Gestionar usuarios**  
