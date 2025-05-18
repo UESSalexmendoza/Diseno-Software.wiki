@@ -27,5 +27,9 @@
 - [📝 Rubricas](https://github.com/UESSalexmendoza/Diseno-Software/tree/main/Fase%202/Rubricas)
 - [📝 Documentacion](https://github.com/UESSalexmendoza/Diseno-Software/tree/main/Fase%202/Documentacion)
 
+## 🏗️ Desarrollo del prototipo
+- 📄 [Prototipo funcional en alta fidelidad]
+   - [Version 01](https://github.com/UESSalexmendoza/Diseno-Software/tree/main/Proyecto/Version%2001/trueque_libros_platform)
+   - [Version Final](https://github.com/UESSalexmendoza/Diseno-Software/tree/main/Proyecto/Version%2002/Aplicacion)
 ## 📁 Documentación Principal
 - [📄 README del Proyecto](../blob/main/README.md)
